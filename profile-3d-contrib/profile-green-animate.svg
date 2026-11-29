@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="3D Contribution Skyline (Light) placeholder">
+  <rect width="840" height="180" rx="12" fill="#f6f8fa" stroke="#2da44e" stroke-opacity="0.45"/>
+  <g fill="#40c463" opacity="0.4">
+    <rect x="44" y="128" width="16" height="24" rx="3"/>
+    <rect x="68" y="106" width="16" height="46" rx="3" fill="#30a14e"/>
+    <rect x="92" y="84" width="16" height="68" rx="3" fill="#216e39"/>
+    <rect x="116" y="114" width="16" height="38" rx="3"/>
+    <rect x="708" y="118" width="16" height="34" rx="3"/>
+    <rect x="732" y="92" width="16" height="60" rx="3" fill="#30a14e"/>
+    <rect x="756" y="72" width="16" height="80" rx="3" fill="#216e39"/>
+    <rect x="780" y="108" width="16" height="44" rx="3"/>
+  </g>
+  <text x="420" y="78" text-anchor="middle" fill="#1a7f37" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">3D Contribution Skyline (Light Emerald)</text>
+  <text x="420" y="108" text-anchor="middle" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Auto-populated by the GitHub Profile 3D Contrib workflow on merge or manual dispatch</text>
+</svg>
