@@ -25,15 +25,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=39D353&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Scroll+down+to+play+a+move+on+my+live+README+chessboard+%E2%99%9F%EF%B8%8F"
+      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=39D353&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Watch+Pac-Man+%26+Snake+chomp+through+my+commit+history+%F0%9F%91%BE"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=1A7F37&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Scroll+down+to+play+a+move+on+my+live+README+chessboard+%E2%99%9F%EF%B8%8F"
+      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=1A7F37&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Watch+Pac-Man+%26+Snake+chomp+through+my+commit+history+%F0%9F%91%BE"
     />
     <img
       alt="Typing SVG intro"
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=1A7F37&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Scroll+down+to+play+a+move+on+my+live+README+chessboard+%E2%99%9F%EF%B8%8F"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=1A7F37&center=true&vCenter=true&width=680&lines=Building+forecasting+%26+analytics+tools+with+Python+%26+SQL;Digital+Futures+Frontier+AI+Programme+%E2%80%A2+ML+%26+Streamlit;Turning+messy+real-world+data+into+clear+decisions;Watch+Pac-Man+%26+Snake+chomp+through+my+commit+history+%F0%9F%91%BE"
     />
   </picture>
 </p>
@@ -51,8 +51,8 @@
   <a href="https://github.com/Bhumgara/grid-reliability-tool">
     <img alt="Current Flagship Project" src="https://img.shields.io/badge/Building-UK_Grid_Reliability_Tool-1a7f37?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=39d353" />
   </a>
-  <a href="#-community-readme-chess">
-    <img alt="Play README Chess" src="https://img.shields.io/badge/Play-README_Chess-2da44e?style=for-the-badge&labelColor=0d1117&logo=lichess&logoColor=white" />
+  <a href="#-pac-man-contribution-arcade">
+    <img alt="Contribution Arcade Pac-Man" src="https://img.shields.io/badge/Arcade-Pac--Man_Commits-2da44e?style=for-the-badge&labelColor=0d1117&logo=pacman&logoColor=facc15" />
   </a>
 </p>
 
@@ -85,7 +85,7 @@ Hi, I'm **Zachary Bhumgara** — a Python-first data & AI engineer focused on pr
 - 🔭 **Focus areas:** Time-series & risk forecasting, business ROI analytics, end-to-end ML pipelines, and interactive Streamlit apps.
 - 🌱 **Programme:** Built data & AI consulting projects through **Digital Futures' Frontier AI Programme** (marketing ROI, telecom churn modelling, live event intelligence, and global health analytics).
 - 🤝 **Open to:** Collaborating on practical Python/ML tooling, energy/sustainability data problems, and data engineering pipelines.
-- ⚡ **Fun fact:** Yes, the chessboard at the bottom of this page actually works — click a move and GitHub Actions plays it live.
+- ⚡ **Fun fact:** My contribution graph moonlights as a 3D skyline, a Snake board, *and* a live Pac-Man arcade — zero GitHub Issues required.
 
 <details>
 <summary>🗺️ <b>Engineering & Data Journey</b> (Mermaid diagram — click to expand)</summary>
@@ -295,80 +295,27 @@ flowchart LR
 
 ---
 
-## ♟️ Community README Chess
+## 👾 Pac-Man Contribution Arcade
 
 > [!TIP]
-> **Fancy a quick move?** Anyone visiting this profile can play the next move! Expand **Pick your next move** below, click a destination square, and hit **Submit new issue** — a GitHub Action validates the move and updates this board in seconds.
+> **Zero GitHub Issues required!** Powered by [`abozanona/pacman-contribution-graph`](https://github.com/abozanona/pacman-contribution-graph), this GitHub Action regenerates a fresh Pac-Man & Ghosts SVG animation directly from my live contribution graph every day — adapting automatically to your GitHub light or dark theme.
 
-It's **<!-- BEGIN TURN -->white<!-- END TURN -->**'s turn to move!
-
-<div align="center">
-
-<!-- BEGIN CHESS BOARD -->
-|   | A | B | C | D | E | F | G | H |   |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **8** | <img src="chess/img/black/rook.svg" width="44px" alt="r"> | <img src="chess/img/black/knight.svg" width="44px" alt="n"> | <img src="chess/img/black/bishop.svg" width="44px" alt="b"> | <img src="chess/img/black/queen.svg" width="44px" alt="q"> | <img src="chess/img/black/king.svg" width="44px" alt="k"> | <img src="chess/img/black/bishop.svg" width="44px" alt="b"> | <img src="chess/img/black/knight.svg" width="44px" alt="n"> | <img src="chess/img/black/rook.svg" width="44px" alt="r"> | **8** |
-| **7** | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | <img src="chess/img/black/pawn.svg" width="44px" alt="p"> | **7** |
-| **6** | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | **6** |
-| **5** | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | **5** |
-| **4** | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | **4** |
-| **3** | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | <img src="chess/img/blank.png" width="44px" alt="."> | **3** |
-| **2** | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | <img src="chess/img/white/pawn.svg" width="44px" alt="P"> | **2** |
-| **1** | <img src="chess/img/white/rook.svg" width="44px" alt="R"> | <img src="chess/img/white/knight.svg" width="44px" alt="N"> | <img src="chess/img/white/bishop.svg" width="44px" alt="B"> | <img src="chess/img/white/queen.svg" width="44px" alt="Q"> | <img src="chess/img/white/king.svg" width="44px" alt="K"> | <img src="chess/img/white/bishop.svg" width="44px" alt="B"> | <img src="chess/img/white/knight.svg" width="44px" alt="N"> | <img src="chess/img/white/rook.svg" width="44px" alt="R"> | **1** |
-|   | **A** | **B** | **C** | **D** | **E** | **F** | **G** | **H** |   |
-<!-- END CHESS BOARD -->
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-light.svg" />
+    <img alt="Pac-Man eating GitHub contribution graph" src="./assets/pacman-light.svg" />
+  </picture>
+</p>
 
 <details>
-<summary>🎯 <b>Pick your next move</b> (click any legal destination square)</summary>
+<summary>🕹️ <b>Arcade Notes</b> (how it works & extra modes)</summary>
 
-<br/>
-
-<!-- BEGIN MOVES LIST -->
-|  FROM  | TO (Click a square to play!) |
-| :----: | :--------------------------- |
-| **A2** | [A3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+A2+to+A3), [A4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+A2+to+A4) |
-| **B1** | [A3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+B1+to+A3), [C3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+B1+to+C3) |
-| **B2** | [B3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+B2+to+B3), [B4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+B2+to+B4) |
-| **C2** | [C3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+C2+to+C3), [C4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+C2+to+C4) |
-| **D2** | [D3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+D2+to+D3), [D4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+D2+to+D4) |
-| **E2** | [E3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E2+to+E3), [E4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E2+to+E4) |
-| **F2** | [F3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+F2+to+F3), [F4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+F2+to+F4) |
-| **G1** | [F3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G1+to+F3), [H3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G1+to+H3) |
-| **G2** | [G3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G2+to+G3), [G4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G2+to+G4) |
-| **H2** | [H3](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+H2+to+H3), [H4](https://github.com/Bhumgara/Bhumgara/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+H2+to+H4) |
-<!-- END MOVES LIST -->
+- Regenerated daily via [`.github/workflows/pacman.yml`](./.github/workflows/pacman.yml) using `player_style: opportunistic`.
+- Automatically switches between `github-dark` and `github` light themes via `<picture>` + `prefers-color-scheme`.
+- Want to rotate in more classic arcade games later (`breakout`, `bomberman`, `galaga`, `tetris`)? Just add them to `games:` in `.github/workflows/pacman.yml`.
 
 </details>
-
-<details>
-<summary>📜 <b>Last 5 moves in this game</b></summary>
-
-<!-- BEGIN LAST MOVES -->
-
-| Move | Author |
-| :--: | :----- |
-| `Start game` | [@Bhumgara](https://github.com/Bhumgara) |
-
-<!-- END LAST MOVES -->
-
-</details>
-
-<details>
-<summary>🏆 <b>Top 10 players across all games</b></summary>
-
-<!-- BEGIN TOP MOVES -->
-
-| Total moves |  User  |
-| :---------: | :----- |
-| — | *Be the first to make a move!* |
-
-<!-- END TOP MOVES -->
-
-</details>
-
-<sub>Powered by GitHub Actions & adapted from <a href="https://github.com/marcizhu/readme-chess">marcizhu/readme-chess</a>. Repo owner can start a fresh game anytime by opening an issue titled <code>Chess: Start new game</code>.</sub>
 
 ---
 

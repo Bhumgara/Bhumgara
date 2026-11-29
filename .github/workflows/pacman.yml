@@ -1,0 +1,48 @@
+name: Generate Contribution Pac-Man
+
+on:
+  schedule:
+    # Runs daily at 01:30 UTC
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-updates
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    name: Generate Pac-Man Contribution Arcade (Light & Dark)
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Pac-Man SVGs
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+          player_style: "opportunistic"
+          hide_month_labels: "false"
+
+      - name: Copy generated SVGs into assets/
+        run: |
+          mkdir -p assets
+          cp dist/pacman-contribution-graph.svg assets/pacman-light.svg
+          cp dist/pacman-contribution-graph-dark.svg assets/pacman-dark.svg
+          rm -rf dist
+
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/pacman-light.svg assets/pacman-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(readme): update contribution Pac-Man animation"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

@@ -13,9 +13,9 @@ All scheduled workflows run daily on staggered UTC schedules so they never colli
 | :--- | :--- | :--- | :--- |
 | **GitHub Profile 3D Contrib** | `.github/workflows/profile-3d.yml` | `profile-3d-contrib/profile-night-green.svg` & `profile-green-animate.svg` | None (`GITHUB_TOKEN`) |
 | **Generate Contribution Snake** | `.github/workflows/snake.yml` | `assets/snake-dark.svg` & `assets/snake-light.svg` | None (`GITHUB_TOKEN`) |
+| **Generate Contribution Pac-Man** | `.github/workflows/pacman.yml` | `assets/pacman-dark.svg` & `assets/pacman-light.svg` | None (`GITHUB_TOKEN`) |
 | **GitHub Metrics Infographic** | `.github/workflows/metrics.yml` | `assets/github-metrics.svg` | Optional `METRICS_TOKEN` PAT for private stats |
 | **WakaTime Readme Stats** | `.github/workflows/waka-readme.yml` | Updates `<!--START_SECTION:waka-->` in `README.md` | `WAKATIME_API_KEY` (gracefully skips until set) |
-| **README Chess** | `.github/workflows/chess.yml` | Plays moves on issues titled `Chess: Move ...` | None (`GITHUB_TOKEN`) |
 
 ## 3. Optional Secrets
 Add these under **Settings → Secrets and variables → Actions** whenever you're ready:

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="Contribution Pac-Man Animation (Light) placeholder">
+  <rect width="840" height="170" rx="12" fill="#f6f8fa" stroke="#2da44e" stroke-opacity="0.45"/>
+  <!-- Pac-Man icon + contribution dots -->
+  <g transform="translate(64, 85)">
+    <path d="M0,0 L16,-11 A19,19 0 1,0 16,11 Z" fill="#eab308"/>
+    <circle cx="2" cy="-9" r="2.2" fill="#24292f"/>
+    <rect x="30" y="-6" width="12" height="12" rx="3" fill="#9be9a8"/>
+    <rect x="48" y="-6" width="12" height="12" rx="3" fill="#40c463"/>
+    <rect x="66" y="-6" width="12" height="12" rx="3" fill="#30a14e"/>
+    <rect x="84" y="-6" width="12" height="12" rx="3" fill="#216e39"/>
+  </g>
+  <!-- Cute teal ghost on right -->
+  <g transform="translate(756, 70)">
+    <path d="M-14,16 L-14,0 A14,14 0 0,1 14,0 L14,16 L9,11 L4,16 L0,11 L-4,16 L-9,11 Z" fill="#0f766e"/>
+    <circle cx="-5" cy="-1" r="3.2" fill="#ffffff"/>
+    <circle cx="5" cy="-1" r="3.2" fill="#ffffff"/>
+    <circle cx="-6" cy="-1" r="1.5" fill="#0d1117"/>
+    <circle cx="4" cy="-1" r="1.5" fill="#0d1117"/>
+  </g>
+  <text x="435" y="76" text-anchor="middle" fill="#1a7f37" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="700">Contribution Arcade: Pac-Man (Light Mode)</text>
+  <text x="435" y="104" text-anchor="middle" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Auto-populated by the Generate Contribution Pac-Man workflow (abozanona/pacman-contribution-graph)</text>
+</svg>
