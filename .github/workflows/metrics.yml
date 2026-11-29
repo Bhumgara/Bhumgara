@@ -1,0 +1,41 @@
+name: GitHub Metrics Infographic
+
+on:
+  schedule:
+    # Runs daily at 01:40 UTC
+    - cron: "40 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-updates
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    name: Generate lowlighter/metrics SVG
+    steps:
+      - name: Generate Metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          # Works out of the box with GITHUB_TOKEN; add a METRICS_TOKEN PAT secret
+          # for private repo stats or extended plugins.
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          filename: assets/github-metrics.svg
+          base: header, activity, community, repositories, metadata
+          config_timezone: Europe/London
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: html, css
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_display: compact
+          committer_message: "chore(readme): update GitHub metrics infographic"

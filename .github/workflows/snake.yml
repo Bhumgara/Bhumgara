@@ -1,0 +1,40 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Runs daily at 01:20 UTC
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-updates
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    name: Generate Snake Animation (Light & Dark)
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Platane/snk SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light&color_snake=#0f766e
+            assets/snake-dark.svg?palette=github-dark&color_snake=#2dd4bf
+
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/snake-light.svg assets/snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(readme): update contribution snake animations"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

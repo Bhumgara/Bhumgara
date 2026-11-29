@@ -1,0 +1,36 @@
+# Reserved for later: rename this file to `blog-post-workflow.yml` when you are
+# ready to auto-sync blog posts, Medium/Substack/Dev.to articles, or YouTube
+# videos via RSS, and uncomment the "Latest Writing" section in README.md.
+#
+# Docs: https://github.com/gautamkrishnar/blog-post-workflow
+
+name: Latest Blog Posts
+
+on:
+  schedule:
+    # Runs daily at 02:20 UTC
+    - cron: "20 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-updates
+  cancel-in-progress: false
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Pull in RSS feed posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          # Replace with one or more comma-separated RSS/Atom feed URLs:
+          feed_list: "https://dev.to/feed/YOUR_HANDLE,https://medium.com/feed/@YOUR_HANDLE"
+          max_post_count: 5
+          commit_message: "chore(readme): update latest blog posts"
